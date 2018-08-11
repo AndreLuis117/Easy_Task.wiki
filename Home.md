@@ -1,1 +1,1 @@
-Welcome to the Easy_Task wiki!
+Bem vindo à documentação do projeto Easy Task!
