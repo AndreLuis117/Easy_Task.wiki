@@ -1,8 +1,14 @@
 ## Caso de uso "Criar tarefas"
-Esse caso de uso se refere a ação de criar novas tarefas dentro do app. O usuário irá inserir um novo registro dentro desse caso de uso.
+Esse caso de uso se refere a ação de criar novas tarefas dentro do app. O usuário irá inserir um novo registro dentro desse caso de uso. Para isso ele deve informar:
+* Título da tarefa
+* Descrição da tarefa
+* Data e horário da execução da tarefa
 
 ## Caso de uso "Editar tarefas"
-Esse caso de uso se refere a ação de editar tarefas já criadas dentro do app. O usuário irá atualizar um registro já existe dentro do programa.
+Esse caso de uso se refere a ação de editar tarefas já criadas dentro do app. O usuário irá atualizar um registro já existe dentro do programa. Nesse caso ele poderá editar as seguintes informações:
+* Título da tarefa
+* Descrição da tarefa
+* Data e horário da execução da tarefa
 
 ## Caso de uso "Deletar tarefas"
 Esse caso de uso se refere a ação de excluir tarefas já criadas no app. O usuário irá deletar um registro de tarefa anteriormente criado dentro da aplicação.
