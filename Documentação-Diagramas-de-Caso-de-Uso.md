@@ -1,3 +1,16 @@
+## Caso de uso "Cadastrar-se"
+Nesse caso de uso o usuário irá se cadastrar, para isso ele dever fornecer:
+* Nome
+* Sobrenome
+* E-mail
+* Senha
+* Confirmação de senha
+
+## Caso de uso "Entrar"
+Caso o usuário já possua um cadastro ele deve "entrar" utilizando os seguintes dados:
+* **LOGIN**: que deverá ser igual ao e-mail
+* **SENHA**: senha fornecida durante o cadastro do usuário
+
 ## Caso de uso "Criar tarefas"
 Esse caso de uso se refere a ação de criar novas tarefas dentro do app. O usuário irá inserir um novo registro dentro desse caso de uso. Para isso ele deve informar:
 * Título da tarefa
