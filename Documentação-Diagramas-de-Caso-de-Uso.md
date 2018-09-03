@@ -32,3 +32,5 @@ Esse caso de uso se refere a ação de consultar/listar tarefas anteriormente cr
 ## Caso de uso "Finalizar Tarefas
 Esse caso de uso se refere a ação de finalizar tarefas anteriormente criadas no app. O usuário irá encerrar no programa tarefas que ele já criou e já finalizou.
 
+## Caso de uso "Consultar dados do usuário"
+Esse caso de uso faz referência a consulta de dados já cadastrados do usuário, dadados esses cadastrados no caso de uso "cadastrar-se". Como um extend a esse caso de uso temos o **"alterar dados do usuário"** onde se poderá alterar os dados antes cadastrados.
