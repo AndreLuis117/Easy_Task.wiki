@@ -1,6 +1,6 @@
 Diagrama de casos de uso:
 
-
+![](https://user-images.githubusercontent.com/37803892/44963220-30000000-aeff-11e8-881d-4c41daf4ea54.png)
 
 
 ## Caso de uso "Cadastrar-se"
