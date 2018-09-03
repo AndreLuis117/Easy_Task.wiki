@@ -1,3 +1,8 @@
+Diagrama de casos de uso:
+
+
+
+
 ## Caso de uso "Cadastrar-se"
 Nesse caso de uso o usuário irá se cadastrar, para isso ele dever fornecer:
 * Nome
